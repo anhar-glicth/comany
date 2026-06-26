@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NusaTech Solutions adalah mitra transformasi digital terpercaya di Indonesia. Kami menyediakan layanan pembuatan website, aplikasi mobile, UI/UX design, dan solusi IT premium untuk bisnis Anda.">
+    <meta name="keywords" content="company profile, nusa tech, website developer indonesia, aplikasi mobile, ui/ux design, solusi digital">
+    <meta name="author" content="NusaTech Solutions">
+    <title>NusaTech Solutions - Transformasi Digital & Solusi IT Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Top Progress Bar -->
+    <div id="scroll-progress-bar"></div>
+
+    <!-- Header / Navbar -->
+    <header id="main-header">
+        <div class="container navbar-container">
+            <a href="#home" class="logo" id="header-logo">
+                <span class="logo-accent">&lt;</span>Nusa<span class="logo-highlight">Tech</span><span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                    <li><a href="#services" class="nav-link">Layanan</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portofolio</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle-btn" aria-label="Toggle Light/Dark Theme" class="btn-icon">
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                </button>
+                <!-- CTA Button in Header -->
+                <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Mulai Proyek</a>
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-toggle" aria-label="Toggle Menu" class="btn-icon mobile-only">
+                    <i class="fa-solid fa-bars hamburger"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-nav-link">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link">Tentang</a></li>
+                <li><a href="#services" class="mobile-nav-link">Layanan</a></li>
+                <li><a href="#portfolio" class="mobile-nav-link">Portofolio</a></li>
+                <li><a href="#testimonials" class="mobile-nav-link">Testimoni</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Kontak</a></li>
+                <li><a href="#contact" class="btn btn-primary mobile-cta">Hubungi Kami</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-left">
+                <span class="hero-badge"><i class="fa-solid fa-rocket"></i> Mitra Transformasi Digital Anda</span>
+                <h1 class="hero-title">
+                    Akselerasi Bisnis Anda Dengan <span class="gradient-text">Solusi Digital</span> Kelas Dunia
+                </h1>
+                <p class="hero-subtitle">
+                    Kami merancang dan membangun platform digital berkinerja tinggi. Kami membantu bisnis Anda tumbuh melalui <span id="typing-text" class="highlight-text"></span><span class="cursor">|</span>
+                </p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary btn-lg glow-effect">Mulai Kolaborasi <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-outline btn-lg">Pelajari Layanan</a>
+                </div>
+                <div class="hero-trust">
+                    <p>Dipercaya oleh UKM, Startup, dan Perusahaan di Indonesia:</p>
+                    <div class="trust-logos">
+                        <div class="trust-logo"><i class="fa-solid fa-layer-group"></i> IndoCorp</div>
+                        <div class="trust-logo"><i class="fa-solid fa-circle-nodes"></i> TaniMaju</div>
+                        <div class="trust-logo"><i class="fa-solid fa-compass-drafting"></i> KaryaSeni</div>
+                        <div class="trust-logo"><i class="fa-solid fa-shield-halved"></i> AmanFin</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-right">
+                <div class="visual-wrapper">
+                    <!-- Glassmorphism Main Dashboard Mock -->
+                    <div class="dashboard-mock">
+                        <div class="mock-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="mock-title">NusaTech Dashboard v1.2</span>
+                        </div>
+                        <div class="mock-body">
+                            <div class="mock-sidebar">
+                                <div class="sidebar-item active"></div>
+                                <div class="sidebar-item"></div>
+                                <div class="sidebar-item"></div>
+                            </div>
+                            <div class="mock-content">
+                                <div class="mock-chart-row">
+                                    <div class="mock-card">
+                                        <div class="card-bar-chart">
+                                            <div class="bar" style="height: 40%"></div>
+                                            <div class="bar" style="height: 60%"></div>
+                                            <div class="bar" style="height: 85%"></div>
+                                            <div class="bar" style="height: 50%"></div>
+                                            <div class="bar" style="height: 75%"></div>
+                                            <div class="bar" style="height: 95%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="mock-card">
+                                        <div class="card-radial-chart">
+                                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                                <path class="circle" stroke-dasharray="85, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                                <text x="18" y="20.35" class="percentage">85%</text>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mock-list">
+                                    <div class="list-item">
+                                        <div class="avatar"></div>
+                                        <div class="text-lines"><span class="line-1"></span><span class="line-2"></span></div>
+                                    </div>
+                                    <div class="list-item">
+                                        <div class="avatar"></div>
+                                        <div class="text-lines"><span class="line-1"></span><span class="line-2"></span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Secondary Floating Decorative Cards -->
+                    <div class="floating-card c1">
+                        <div class="f-icon purple"><i class="fa-solid fa-code"></i></div>
+                        <div class="f-text">
+                            <h4>Clean Code</h4>
+                            <p>Optimized & Scalable</p>
+                        </div>
+                    </div>
+                    <div class="floating-card c2">
+                        <div class="f-icon blue"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="f-text">
+                            <h4>+142% Growth</h4>
+                            <p>Conversion Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-info">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2 class="section-title">Inovator Digital Terpercaya Untuk Mengembangkan Bisnis Anda</h2>
+                    <p class="about-desc">
+                        NusaTech Solutions didirikan untuk menjembatani kesenjangan antara potensi bisnis tradisional dan peluang digital modern. Kami adalah tim insinyur perangkat lunak, perancang kreatif, dan pakar strategi pemasaran yang berdedikasi untuk menciptakan solusi digital yang berdampak nyata.
+                    </p>
+                    
+                    <div class="vision-mission">
+                        <div class="vision-card">
+                            <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div>
+                                <h3>Visi Kami</h3>
+                                <p>Menjadi mitra transformasi digital terdepan di Asia Tenggara, melahirkan inovasi yang memberdayakan bisnis.</p>
+                            </div>
+                        </div>
+                        <div class="mission-card">
+                            <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <div>
+                                <h3>Misi Kami</h3>
+                                <p>Menyajikan perangkat lunak kelas dunia, menyederhanakan infrastruktur IT, dan meluncurkan strategi pemasaran yang menguntungkan klien.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stats-grid">
+                        <div class="stat-box count-box">
+                            <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Proyek Selesai</p>
+                        </div>
+                        <div class="stat-box count-box">
+                            <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+                            <p class="stat-label">Kepuasan Klien</p>
+                        </div>
+                        <div class="stat-box count-box">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Anggota Tim</p>
+                        </div>
+                        <div class="stat-box count-box">
+                            <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Tahun Pengalaman</p>
+                        </div>
+                    </div>
+                    <div class="stats-cta">
+                        <div class="cta-message">
+                            <h4>Siap mewujudkan ide luar biasa Anda?</h4>
+                            <p>Hubungi tim ahli kami dan mari berdiskusi tentang bagaimana kami dapat membantu Anda.</p>
+                        </div>
+                        <a href="#contact" class="btn btn-secondary">Diskusikan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Layanan Kami</span>
+                <h2 class="section-title">Solusi IT Komprehensif untuk Berbagai Kebutuhan Bisnis</h2>
+                <p class="section-subtitle">Kami menyediakan rangkaian layanan teknologi end-to-end dengan kualitas premium untuk mendorong keunggulan kompetitif Anda.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Web Development -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-text">Website dinamis, sistem e-commerce, portal korporat, dan landing page performa tinggi yang dioptimalkan untuk SEO dan konversi maksimal.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Single Page Application (SPA)</li>
+                        <li><i class="fa-solid fa-check"></i> Sistem CMS & Custom Dashboard</li>
+                        <li><i class="fa-solid fa-check"></i> E-Commerce Skala Enterprise</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Mobile App Development -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3 class="service-title">Mobile App Development</h3>
+                    <p class="service-text">Aplikasi mobile native (iOS & Android) dan hybrid yang responsif, mulus, dan dirancang dengan arsitektur tangguh untuk pengalaman pengguna terbaik.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> iOS & Android App Development</li>
+                        <li><i class="fa-solid fa-check"></i> Flutter & React Native Hybrid</li>
+                        <li><i class="fa-solid fa-check"></i> Integrasi API Pihak Ketiga</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: UI/UX Design -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-text">Riset pengguna yang mendalam, wireframing, pembuatan prototipe interaktif, dan desain antarmuka modern yang memanjakan mata serta mudah digunakan.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> User Research & Persona</li>
+                        <li><i class="fa-solid fa-check"></i> Wireframing & Prototyping</li>
+                        <li><i class="fa-solid fa-check"></i> Desain Visual Modern & Estetis</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: Cloud & IT Infrastructure -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <h3 class="service-title">Cloud & Infrastructure</h3>
+                    <p class="service-text">Migrasi cloud aman, setup server modern, orkestrasi kontainer, arsitektur microservices, dan monitoring sistem 24/7 untuk memastikan waktu aktif tinggi.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Setup AWS, GCP & Azure</li>
+                        <li><i class="fa-solid fa-check"></i> Docker & Kubernetes</li>
+                        <li><i class="fa-solid fa-check"></i> CI/CD Pipeline Automation</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5: SEO & Digital Marketing -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                    <h3 class="service-title">Digital Marketing & SEO</h3>
+                    <p class="service-text">Meningkatkan kehadiran online Anda secara eksponensial di mesin pencari melalui optimasi kata kunci, kampanye iklan digital berbayar, dan strategi sosial media.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> On-Page & Off-Page SEO</li>
+                        <li><i class="fa-solid fa-check"></i> Manajemen Kampanye Google Ads</li>
+                        <li><i class="fa-solid fa-check"></i> Social Media Branding Strategy</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6: IT Consulting & Maintenance -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="service-title">IT Consulting & Support</h3>
+                    <p class="service-text">Konsultasi strategi arsitektur sistem, audit keamanan sistem digital, pemeliharaan rutin aplikasi, serta dukungan teknis tingkat lanjut secara berkala.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Audit Keamanan & Kinerja</li>
+                        <li><i class="fa-solid fa-check"></i> Rencana Roadmap IT Perusahaan</li>
+                        <li><i class="fa-solid fa-check"></i> Dukungan Teknis 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Portofolio Proyek</span>
+                <h2 class="section-title">Karya Digital Terbaik yang Telah Kami Selesaikan</h2>
+                <p class="section-subtitle">Berikut adalah beberapa proyek sukses dari klien kami di berbagai sektor industri.</p>
+            </div>
+
+            <!-- Portfolio Filter Controls -->
+            <div class="portfolio-filters" id="portfolio-filters-container">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Project 1: NusaMart (Web) -->
+                <div class="portfolio-item show" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img web-bg-1">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-store"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3 class="portfolio-title">NusaMart E-Commerce</h3>
+                            <p class="portfolio-desc">Platform toko online multi-tenant modern dengan dashboard analitik real-time, gateway pembayaran lengkap, dan manajemen stok inventaris otomatis.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-nusamart">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: SehatYuk (Mobile) -->
+                <div class="portfolio-item show" data-category="mobile">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img mobile-bg-1">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-heart-pulse"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Mobile App</span>
+                            <h3 class="portfolio-title">SehatYuk Telemedicine</h3>
+                            <p class="portfolio-desc">Aplikasi konsultasi kesehatan daring dan pemesanan obat dengan integrasi resep digital, pembayaran elektronik, serta konsultasi video HD.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-sehatyuk">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: IndoBank (Design) -->
+                <div class="portfolio-item show" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img design-bg-1">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-wallet"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3 class="portfolio-title">IndoBank Mobile Wallet</h3>
+                            <p class="portfolio-desc">Redesain antarmuka aplikasi dompet digital nasional dengan fokus pada minimalisme, kemudahan transfer uang, dan personalisasi visual akun.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-indobank">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: TaniSmart (Web) -->
+                <div class="portfolio-item show" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img web-bg-2">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-seedling"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3 class="portfolio-title">TaniSmart IoT Dashboard</h3>
+                            <p class="portfolio-desc">Sistem monitoring pertanian cerdas berbasis IoT yang melacak kelembapan tanah, suhu udara, serta kebutuhan pupuk real-time via grafik interaktif.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-tanismart">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: KargoGo (Mobile) -->
+                <div class="portfolio-item show" data-category="mobile">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img mobile-bg-2">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-truck-ramp-box"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Mobile App</span>
+                            <h3 class="portfolio-title">KargoGo Logistics App</h3>
+                            <p class="portfolio-desc">Aplikasi pelacakan logistik real-time, manajemen armada truk, dan tanda tangan pengiriman digital untuk mengoptimalkan operasional pengiriman barang.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-kargogo">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: EcoTour (Design) -->
+                <div class="portfolio-item show" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <div class="placeholder-img design-bg-2">
+                                <div class="svg-wrapper">
+                                    <i class="fa-solid fa-earth-asia"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3 class="portfolio-title">EcoTour Travel Guide</h3>
+                            <p class="portfolio-desc">Desain antarmuka aplikasi pemesanan wisata ramah lingkungan yang menekankan aspek petualangan lokal, peta interaktif, dan estimasi jejak karbon.</p>
+                            <button class="btn-text open-modal-btn" data-modal="modal-ecotour">Lihat Detail <i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Detail Modals -->
+    <!-- Modal 1 -->
+    <div id="modal-nusamart" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img web-bg-1">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-store"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">Web Development</span>
+                    <h2>NusaMart E-Commerce Platform</h2>
+                    <p class="modal-desc">
+                        NusaMart adalah sistem e-commerce berskala enterprise yang tangguh. Dirancang dengan teknologi modern untuk menangani ribuan transaksi per menit. Memiliki sistem inventaris terintegrasi dan modul analitik pintar untuk membantu pemilik bisnis melacak penjualan secara otomatis.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> PT Nusa Retail Indonesia</div>
+                        <div><strong>Durasi:</strong> 4 Bulan</div>
+                        <div><strong>Teknologi:</strong> HTML5, CSS Grid, Vanilla JS, Node.js, PostgreSQL</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Kunjungi Demo Live <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal-sehatyuk" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img mobile-bg-1">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-heart-pulse"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">Mobile App</span>
+                    <h2>SehatYuk Telemedicine</h2>
+                    <p class="modal-desc">
+                        Aplikasi telemedicine mutakhir yang menghubungkan pasien langsung dengan dokter spesialis berpengalaman. Dibuat dengan antarmuka yang sangat ramah pengguna untuk memudahkan pasien lansia, dilengkapi dengan layanan konsultasi video terenkripsi, pembayaran asuransi, dan pengiriman resep obat terintegrasi.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> Yayasan Sehat Nusantara</div>
+                        <div><strong>Durasi:</strong> 5 Bulan</div>
+                        <div><strong>Teknologi:</strong> Flutter, Firebase, WebRTC API, Stripe Gateway</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Buka di PlayStore <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal-indobank" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img design-bg-1">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-wallet"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">UI/UX Design</span>
+                    <h2>IndoBank Mobile Wallet Redesign</h2>
+                    <p class="modal-desc">
+                        Proyek redesain menyeluruh aplikasi perbankan seluler IndoBank untuk menyederhanakan pengalaman transfer dan pembayaran QRIS. Kami melakukan survei dan pengujian kegunaan mendalam kepada 500+ partisipan sebelum merilis antarmuka minimalis baru yang berhasil menaikkan kepuasan pengguna sebesar 40%.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> PT Bank Digital Indonesia</div>
+                        <div><strong>Durasi:</strong> 2.5 Bulan</div>
+                        <div><strong>Teknologi:</strong> Figma, Adobe Illustrator, UserTesting Platform</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Lihat di Figma Community <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal-tanismart" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img web-bg-2">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-seedling"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">Web Development & IoT</span>
+                    <h2>TaniSmart IoT Farming System</h2>
+                    <p class="modal-desc">
+                        Dashboard manajemen dan monitoring lahan tani otomatis berbasis sensor IoT. Membantu petani berskala besar memantau kadar air, pH tanah, suhu udara, serta mendeteksi hama sejak dini. Sistem otomatisasi ini juga mengontrol pompa penyiraman air jarak jauh lewat web browser.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> Koperasi Tani Maju Sejahtera</div>
+                        <div><strong>Durasi:</strong> 6 Bulan</div>
+                        <div><strong>Teknologi:</strong> HTML5/CSS, React.js, WebSockets, ESP32 Microcontrollers</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Kunjungi Dashboard <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div id="modal-kargogo" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img mobile-bg-2">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">Mobile App</span>
+                    <h2>KargoGo Logistics Management</h2>
+                    <p class="modal-desc">
+                        Aplikasi yang didesain khusus untuk memudahkan pengelolaan logistik darat secara real-time. Memungkinkan pengemudi mengunggah bukti pengiriman (foto & tanda tangan), melacak koordinat GPS kendaraan, dan menerima rute terbaik secara otomatis untuk menghemat bahan bakar.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> PT Kargo Lintas Nusantara</div>
+                        <div><strong>Durasi:</strong> 4 Bulan</div>
+                        <div><strong>Teknologi:</strong> React Native, Google Maps API, Node.js Backend</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Buka di AppStore <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div id="modal-ecotour" class="project-modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="placeholder-img design-bg-2">
+                        <div class="svg-wrapper big"><i class="fa-solid fa-earth-asia"></i></div>
+                    </div>
+                </div>
+                <div class="modal-details">
+                    <span class="modal-badge">UI/UX Design</span>
+                    <h2>EcoTour Travel Application UI</h2>
+                    <p class="modal-desc">
+                        Proyek konseptual dan riset UI/UX untuk aplikasi pariwisata ramah lingkungan. Kami memformulasikan desain navigasi yang dinamis, palet warna bertema bumi (earth tones) yang menenangkan, serta fitur unik kartu emisi karbon untuk memicu kesadaran pelancong terhadap lingkungan.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Klien:</strong> Yayasan Wisata Hijau</div>
+                        <div><strong>Durasi:</strong> 2 Bulan</div>
+                        <div><strong>Teknologi:</strong> Figma, Photoshop, Miro for Brainstorming</div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn btn-primary" onclick="alert('Ini adalah demo website perusahaan simulasi.'); return false;">Lihat Studi Kasus Behance <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Testimoni Klien</span>
+                <h2 class="section-title">Apa yang Klien Kami Katakan Tentang NusaTech</h2>
+                <p class="section-subtitle">Keberhasilan klien adalah kebanggaan kami. Kami berkomitmen memberikan kontribusi nyata dalam kesuksesan jangka panjang mitra kami.</p>
+            </div>
+
+            <!-- Testimonials Slider Wrapper -->
+            <div class="testimonials-slider-container">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-text">
+                                "Bekerja sama dengan NusaTech Solutions adalah keputusan terbaik untuk sistem e-commerce kami. NusaMart mempermudah manajemen transaksi harian kami dan mendongkrak penjualan online hingga 60% sejak diluncurkan. Dukungan teknisnya luar biasa cepat!"
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                                <div class="user-info">
+                                    <h4>Budi Santoso</h4>
+                                    <p>CEO, PT Nusa Retail Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-text">
+                                "Aplikasi telemedicine SehatYuk yang dibangun oleh NusaTech mendapatkan tanggapan yang sangat positif dari pasien kami. Desainnya sangat rapi dan pengerjaan tepat waktu. Kami sangat merekomendasikan layanan pengembangan aplikasi mereka."
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                                <div class="user-info">
+                                    <h4>dr. Sarah Amalia</h4>
+                                    <p>Direktur Operasional, Yayasan Sehat Nusantara</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="testimonial-text">
+                                "Tim UI/UX NusaTech sangat kooperatif dan responsif. Mereka berhasil mengubah antarmuka dompet digital kami (IndoBank) menjadi jauh lebih elegan dan intuitif. Pengguna aktif harian kami meningkat drastis setelah pembaruan desain ini dirilis."
+                            </p>
+                            <div class="testimonial-user">
+                                <div class="user-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                                <div class="user-info">
+                                    <h4>Hendra Wijaya</h4>
+                                    <p>Head of Product, PT Bank Digital Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Navigation Controls -->
+                <div class="slider-controls">
+                    <button id="prev-slide" class="control-btn" aria-label="Slide Sebelumnya"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="slider-dots" id="slider-dots">
+                        <!-- Dots will be generated dynamically or standard -->
+                        <span class="dot-indicator active" data-slide="0"></span>
+                        <span class="dot-indicator" data-slide="1"></span>
+                        <span class="dot-indicator" data-slide="2"></span>
+                    </div>
+                    <button id="next-slide" class="control-btn" aria-label="Slide Selanjutnya"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-panel">
+                    <span class="section-badge">Hubungi Kami</span>
+                    <h2 class="section-title">Mari Bekerja Sama Mewujudkan Solusi Impian Anda</h2>
+                    <p class="contact-panel-desc">Ada proyek besar yang ingin didiskusikan? Atau sekadar ingin menyapa? Kirim pesan kepada kami dan tim kami akan segera menghubungi Anda dalam waktu 24 jam.</p>
+                    
+                    <div class="contact-detail-items">
+                        <div class="detail-item">
+                            <div class="item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="item-text">
+                                <h4>Alamat Kantor</h4>
+                                <p>Menara Digital Indonesia, Lantai 12A, Jl. Jendral Sudirman Kav. 21, Jakarta Selatan, DKI Jakarta 12190</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="item-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="item-text">
+                                <h4>Email Kami</h4>
+                                <p>info@nusatech.my.id</p>
+                                <p>support@nusatech.my.id</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="item-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="item-text">
+                                <h4>Telepon / WhatsApp</h4>
+                                <p>+62 (21) 5098-8877 (Office)</p>
+                                <p>+62 812-3456-7890 (Customer Care)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-networks">
+                        <h4>Ikuti Media Sosial Kami:</h4>
+                        <div class="social-icons">
+                            <a href="#" aria-label="LinkedIn NusaTech" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Instagram NusaTech" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="YouTube NusaTech" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" aria-label="Facebook NusaTech" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="contact-form-panel">
+                    <div class="form-container-card">
+                        <h3>Kirim Pesan</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Nama Lengkap <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user input-icon"></i>
+                                    <input type="text" id="form-name" name="name" placeholder="Masukkan nama lengkap Anda" required>
+                                </div>
+                                <span class="error-msg" id="error-name">Nama harus diisi.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Email Bisnis <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon"></i>
+                                    <input type="email" id="form-email" name="email" placeholder="contoh@perusahaan.com" required>
+                                </div>
+                                <span class="error-msg" id="error-email">Masukkan format email yang valid.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subjek Pesan <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-bookmark input-icon"></i>
+                                    <input type="text" id="form-subject" name="subject" placeholder="Topik pembicaraan" required>
+                                </div>
+                                <span class="error-msg" id="error-subject">Subjek harus diisi.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Pesan Anda <span class="required">*</span></label>
+                                <textarea id="form-message" name="message" rows="5" placeholder="Tuliskan kebutuhan proyek Anda atau pertanyaan di sini..." required></textarea>
+                                <span class="error-msg" id="error-message">Pesan tidak boleh kosong.</span>
+                            </div>
+
+                            <button type="submit" id="submit-btn" class="btn btn-primary btn-block glow-effect">
+                                <span class="btn-text-content">Kirim Pesan Sekarang <i class="fa-regular fa-paper-plane"></i></span>
+                                <span class="loading-spinner hidden"><i class="fa-solid fa-spinner fa-spin"></i> Mengirim...</span>
+                            </button>
+                        </form>
+
+                        <!-- Form Success Popup Alert -->
+                        <div id="form-success-alert" class="form-alert success hidden">
+                            <div class="alert-icon"><i class="fa-regular fa-circle-check"></i></div>
+                            <div class="alert-text">
+                                <h4>Pesan Terkirim!</h4>
+                                <p>Terima kasih telah menghubungi NusaTech. Tim kami akan segera menanggapi email Anda dalam kurun waktu 24 jam.</p>
+                            </div>
+                            <button id="close-alert-btn" class="close-alert">&times;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-accent">&lt;</span>Nusa<span class="logo-highlight">Tech</span><span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="brand-pitch">Membantu bisnis memperluas jangkauan digital dan mencapai puncak kinerja melalui rekayasa teknologi berkualitas tinggi.</p>
+                <p class="copyright-desktop">&copy; 2026 NusaTech Solutions. Hak Cipta Dilindungi Undang-Undang.</p>
+            </div>
+
+            <div class="footer-links-col">
+                <h3>Link Cepat</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h3>Layanan</h3>
+                <ul class="footer-links">
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">Mobile Applications</a></li>
+                    <li><a href="#services">UI/UX Design Studio</a></li>
+                    <li><a href="#services">Cloud Setup & Ops</a></li>
+                    <li><a href="#services">Digital Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Berlangganan Info</h3>
+                <p>Dapatkan update tren teknologi terbaru dan studi kasus bisnis dari tim ahli kami langsung ke inbox Anda.</p>
+                <form id="newsletter-form" class="newsletter-form" onsubmit="event.preventDefault(); alert('Terima kasih! Anda telah berlangganan newsletter kami.'); this.reset();">
+                    <input type="email" placeholder="Alamat email Anda" required aria-label="Email Newsletter">
+                    <button type="submit" class="btn btn-secondary" aria-label="Langganan"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom mobile-only">
+            <p class="copyright-mobile">&copy; 2026 NusaTech Solutions. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div id="floating-actions">
+        <!-- WhatsApp Chat Widget -->
+        <div class="wa-widget-container" id="wa-widget">
+            <button class="wa-trigger" id="wa-trigger-btn" aria-label="Chat WhatsApp NusaTech">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span class="badge-online"></span>
+            </button>
+            <div class="wa-chat-window hidden" id="wa-chat-window">
+                <div class="wa-header">
+                    <div class="wa-avatar">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span class="badge-online-big"></span>
+                    </div>
+                    <div class="wa-header-info">
+                        <h4>NusaTech Support</h4>
+                        <p>Klien Layanan • Online</p>
+                    </div>
+                    <button class="wa-close" id="wa-close-btn">&times;</button>
+                </div>
+                <div class="wa-body">
+                    <p class="wa-msg-receive">Halo! Ada yang bisa kami bantu hari ini? Tim kami siap menjawab pertanyaan seputar proyek Anda. 😊</p>
+                </div>
+                <div class="wa-footer">
+                    <a href="https://wa.me/6281234567890?text=Halo%20NusaTech%2C%20saya%20tertarik%20untuk%20berdiskusi%20tentang%20proyek%20baru." target="_blank" rel="noopener" class="wa-send-btn">
+                        Mulai Chat di WhatsApp <i class="fa-solid fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button id="back-to-top-btn" class="btn-icon" aria-label="Kembali ke Atas">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
